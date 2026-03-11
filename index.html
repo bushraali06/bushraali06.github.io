@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bushra Ali — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">BA</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">BUSHRA</div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring"></div>
+        <img src="picture.jpg" alt="Bushra Ali" class="hero-photo" id="heroPhoto"/>
+        <div class="hero-photo-dot dot1"></div>
+        <div class="hero-photo-dot dot2"></div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Bushra <em>Ali</em></h1>
+        <p class="hero-title">Business Analytics &amp; IT Student <span class="divider">·</span> Rutgers University</p>
+        <p class="hero-sub">Turning data into decisions &amp; ideas into experiences.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Get In Touch</a>
+          <a href="#about" class="btn-ghost">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-heading">A little <em>about</em> me</h2>
+          <div class="about-card">
+            <img src="picture.jpg" alt="Bushra Ali" class="about-img"/>
+            <div class="about-card-detail">
+              <span>📍 Parlin, NJ</span>
+              <span>📚 Class of 2028</span>
+              <span>⭐ GPA 3.5</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-text">I'm a <strong>Business Analytics & Information Technology</strong> student at Rutgers Business School, passionate about using data and technology to drive meaningful decisions.</p>
+          <p class="about-text">With hands-on customer service experience at companies like Ulta Beauty and Walgreens, I've developed strong communication, problem-solving, and relationship-building skills — while also building technical foundations in SQL, Excel, HTML, and Python.</p>
+          <p class="about-text">Outside of academics, I'm actively involved in community service and leadership through <em>Young Muslims Sayreville</em> and volunteer work with hunger relief organizations.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3.5</span>
+              <span class="stat-label">GPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Customers/Shift</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label">02 — Experience</div>
+      <h2 class="section-heading">Where I've <em>worked</em></h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Oct 2025 — Present</div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>Beauty Advisor</h3>
+              <span class="company-badge">Ulta Beauty</span>
+            </div>
+            <p class="timeline-loc">📍 Marlboro, New Jersey</p>
+            <ul class="timeline-list">
+              <li>Provided personalized beauty recommendations to 30–50 customers per shift</li>
+              <li>Maintained store standards by restocking merchandise and arranging displays</li>
+              <li>Promoted Ulta's loyalty program and credit card sign-ups at checkout</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2025 — Aug 2025</div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>Front End Cashier</h3>
+              <span class="company-badge">Walgreens</span>
+            </div>
+            <p class="timeline-loc">📍 Old Bridge, New Jersey</p>
+            <ul class="timeline-list">
+              <li>Operated POS system processing cash and credit transactions with accuracy</li>
+              <li>Assisted customers with product inquiries and rewards program enrollment</li>
+              <li>Restocked and organized product displays with accurate labeling</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sep 2023 — Sep 2024</div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>Crew Member</h3>
+              <span class="company-badge">Dunkin'</span>
+            </div>
+            <p class="timeline-loc">📍 Old Bridge, New Jersey</p>
+            <ul class="timeline-list">
+              <li>Delivered fast, friendly service in-person and drive-thru (50+ customers/shift)</li>
+              <li>Operated cash register with efficiency and accuracy</li>
+              <li>Maintained a clean, safe work area per health and safety regulations</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-label">03 — Projects</div>
+      <h2 class="section-heading">Things I've <em>built</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-icon">💻</div>
+          <div class="project-content">
+            <h3>Interactive Web Features</h3>
+            <p class="project-date">Computer Applications · Jan–May 2025</p>
+            <p class="project-desc">Developed interactive web features and dynamic user interfaces as part of coursework. Built and debugged responsive front-end code to optimize performance and user experience.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon">📊</div>
+          <div class="project-content">
+            <h3>Data Analysis Projects</h3>
+            <p class="project-date">Business Analytics Coursework · 2025</p>
+            <p class="project-desc">Applied data interpretation and trend analysis techniques using Excel and SQL to derive actionable business insights. Focused on decision-making models and analytical frameworks.</p>
+            <div class="project-tags">
+              <span>SQL</span><span>Excel</span><span>Data Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon">🤝</div>
+          <div class="project-content">
+            <h3>Community Leadership</h3>
+            <p class="project-date">Young Muslims Sayreville · Ongoing</p>
+            <p class="project-desc">Led weekly leadership meetings, managed social media presence, and organized community events. Volunteered at American Muslims for Hunger Relief, serving dozens of individuals per shift.</p>
+            <div class="project-tags">
+              <span>Leadership</span><span>Social Media</span><span>Volunteering</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">04 — Skills</div>
+      <h2 class="section-heading">What I <em>know</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <div class="skill-group-icon">📈</div>
+          <h3>Business</h3>
+          <div class="skill-pills">
+            <span>Business Fundamentals</span>
+            <span>Decision Making</span>
+            <span>Data Interpretation</span>
+            <span>Trend Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group-icon">⚙️</div>
+          <h3>Technical</h3>
+          <div class="skill-pills">
+            <span>Microsoft Excel</span>
+            <span>SQL</span>
+            <span>HTML</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group-icon">🌸</div>
+          <h3>Soft Skills</h3>
+          <div class="skill-pills">
+            <span>Customer Service</span>
+            <span>Communication</span>
+            <span>Leadership</span>
+            <span>Team Collaboration</span>
+            <span>Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group-icon">🌐</div>
+          <h3>Languages</h3>
+          <div class="skill-pills">
+            <span>English (Native)</span>
+            <span>Urdu (Native)</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label">05 — Contact</div>
+      <h2 class="section-heading">Let's <em>connect</em></h2>
+      <p class="contact-intro">I'm always open to new opportunities, collaborations, or just a friendly chat.</p>
+      <div class="contact-cards">
+        <a href="mailto:ba545@scarletmail.rutgers.edu" class="contact-card">
+          <div class="contact-card-icon">✉️</div>
+          <div>
+            <p class="contact-card-label">Email</p>
+            <p class="contact-card-val">ba545@scarletmail.rutgers.edu</p>
+          </div>
+        </a>
+        <a href="tel:8484590456" class="contact-card">
+          <div class="contact-card-icon">📞</div>
+          <div>
+            <p class="contact-card-label">Phone</p>
+            <p class="contact-card-val">(848) 459-0456</p>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/bushra-alii" target="_blank" class="contact-card">
+          <div class="contact-card-icon">💼</div>
+          <div>
+            <p class="contact-card-label">LinkedIn</p>
+            <p class="contact-card-val">linkedin.com/in/bushra-alii</p>
+          </div>
+        </a>
+        <a href="#" class="contact-card">
+          <div class="contact-card-icon">📍</div>
+          <div>
+            <p class="contact-card-label">Location</p>
+            <p class="contact-card-val">Parlin, New Jersey 08859</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Bushra Ali · Designed with care 🌸</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
